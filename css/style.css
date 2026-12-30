@@ -1,0 +1,999 @@
+
+
+
+/* =========================================
+   1. Global Styles
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fb;
+    color: #202b40;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =========================================
+   2. Sidebar
+========================================= */
+
+.sidebar {
+    width: 245px;
+    min-height: 100vh;
+    background: #172033;
+    color: #ffffff;
+    padding: 30px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.brand {
+    padding: 0 12px 38px;
+}
+
+.brand h2 {
+    font-size: 29px;
+    letter-spacing: -1.2px;
+}
+
+.brand h2 span {
+    color: #8b7cf6;
+}
+
+.brand p {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #94a3b8;
+    margin-top: 6px;
+}
+
+.nav-heading {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #7f8ba3;
+    padding: 0 12px;
+    margin-bottom: 15px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 12px;
+    color: #b8c2d4;
+    text-decoration: none;
+    font-size: 13px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.nav-link span {
+    font-size: 17px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #303b55;
+    color: #ffffff;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 20px 12px 0;
+    border-top: 1px solid #303b55;
+}
+
+.sidebar-footer p {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #94a3b8;
+    margin-bottom: 7px;
+}
+
+.sidebar-footer span {
+    font-size: 11px;
+    color: #cbd5e1;
+}
+
+
+/* =========================================
+   3. Main Dashboard
+========================================= */
+
+.dashboard-main {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    background: #ffffff;
+    padding: 20px 35px;
+    border-bottom: 1px solid #e8ecf2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.breadcrumb {
+    color: #94a3b8;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.topbar h2 {
+    font-size: 21px;
+}
+
+.topbar-status {
+    font-size: 12px;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+}
+
+.dashboard-content {
+    padding: 22px 28px;
+    max-width: 1700px;
+    margin: auto;
+}
+
+
+/* =========================================
+   4. Company Overview - Enhanced Design
+========================================= */
+
+.company-header {
+    background: linear-gradient(120deg, #172554, #312e81);
+    color: #ffffff;
+    padding: 25px 28px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 18px;
+    /* New enhancements */
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(23, 37, 84, 0.12);
+}
+
+.section-label {
+    color: #c4b5fd;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+}
+
+.company-header h1 {
+    color: #ffffff;
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.company-description {
+    color: #dbeafe;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 650px;
+}
+
+.company-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.company-highlights span {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.08);
+    color: #e0e7ff;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.company-tag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    color: #e0e7ff;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 11px 15px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.company-tag-dot {
+    width: 7px;
+    height: 7px;
+    background: #a5f3fc;
+    border-radius: 50%;
+}
+
+/* =========================================
+   5. Summary Cards
+========================================= */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.card {
+    background: linear-gradient(135deg, #ffffff, #f8faff);
+    border: 1px solid #e0e7ff;
+    border-radius: 14px;
+    padding: 19px;
+    position: relative;
+    overflow: hidden;
+    transition: 0.25s ease;
+    box-shadow: 0 4px 14px rgba(30, 41, 59, 0.04);
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(30, 41, 59, 0.07);
+}
+
+.card p {
+    color: #7b8799;
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.card h2 {
+    font-size: 25px;
+    color: #202b40;
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+.card span {
+    color: #a0a9b7;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   6. Analytics Grid
+========================================= */
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+.financial-section,
+.distribution-section,
+.issues-section,
+.timeline-section,
+.records-section {
+    background: linear-gradient(145deg, #ffffff, #fcfcff);
+    padding: 20px;
+    border: 1px solid #e0e7ff;
+    border-radius: 14px;
+    min-width: 0;
+    box-shadow: 0 5px 16px rgba(30, 41, 59, 0.045);
+    transition: box-shadow 0.25s ease;
+}
+
+.financial-section:hover,
+.distribution-section:hover,
+.issues-section:hover,
+.timeline-section:hover,
+.records-section:hover {
+    box-shadow: 0 8px 22px rgba(30, 41, 59, 0.08);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    font-size: 17px;
+    color: #202b40;
+    margin-bottom: 6px;
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: #94a0b0;
+}
+
+.unit-label {
+    background: #f1efff;
+    color: #7565d8;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   7. Financial Performance Chart
+========================================= */
+
+#financialChart {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+
+#financialChart canvas {
+    max-width: 100%;
+}
+
+
+/* =========================================
+   8. Filing Distribution Chart
+========================================= */
+
+.distribution-chart {
+    position: relative;
+    width: 100%;
+    height: 300px;
+}
+
+
+/* =========================================
+   9. Data Quality Insights
+========================================= */
+
+.issue-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #f8f9fc;
+    border: 1px solid #edf0f5;
+    border-left: 4px solid #e49a42;
+    border-radius: 8px;
+}
+
+.issue-item h3 {
+    font-size: 13px;
+    color: #303b50;
+    margin-bottom: 7px;
+}
+
+.issue-item p {
+    font-size: 12px;
+    color: #778397;
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.issue-severity {
+    font-size: 10px;
+    font-weight: 700;
+    color: #b87525;
+}
+
+
+/* =========================================
+   10. Company Timeline
+========================================= */
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.timeline-date {
+    color: #7565d8;
+    font-weight: 600;
+    font-size: 11px;
+}
+
+.timeline-content {
+    border-left: 2px solid #a99de9;
+    padding-left: 15px;
+}
+
+.timeline-content h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #303b50;
+}
+
+.timeline-content p {
+    font-size: 12px;
+    color: #8490a3;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   11. Financial Records
+========================================= */
+
+.records-section {
+    grid-column: 1 / -1;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+
+th {
+    background: #172554;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: left;
+    padding: 16px 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 12px;
+    color: #4b5870;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+tbody tr:hover {
+    background: #eef2ff;
+    transition: background 0.2s ease;
+}
+
+td:first-child {
+    color: #7565d8;
+    font-weight: 600;
+}
+
+
+
+/* =========================================
+   12. Footer
+========================================= */
+
+.dashboard-footer {
+    margin-top: 25px;
+    padding: 18px 0;
+    border-top: 1px solid #e8ecf2;
+    color: #8792a4;
+    font-size: 11px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+
+/* =========================================
+   13. Responsive Design
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .summary-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .records-section {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 190px;
+        padding: 20px;
+    }
+
+    .dashboard-content {
+        padding: 22px 28px;
+    }
+
+    .topbar {
+        padding: 18px 20px;
+    }
+
+    .company-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-footer {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 15px;
+    }
+
+    .brand {
+        padding: 0 5px 15px;
+    }
+
+    .sidebar-nav {
+        flex-direction: row;
+        overflow-x: auto;
+        gap: 6px;
+    }
+
+    .nav-heading,
+    .sidebar-footer {
+        display: none;
+    }
+
+    .nav-link {
+        white-space: nowrap;
+        font-size: 11px;
+        padding: 10px;
+    }
+
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-content {
+        padding: 15px;
+    }
+
+    .topbar-status {
+        display: none;
+    }
+
+    .company-header h1 {
+        font-size: 21px;
+    }
+
+    .financial-section,
+    .distribution-section,
+    .issues-section,
+    .timeline-section,
+    .records-section {
+        padding: 17px;
+    }
+
+    #financialChart {
+        height: 280px;
+    }
+
+    .distribution-chart {
+        height: 300px;
+        max-width: 100%;
+    }
+}
+
+/* =====================================
+   Year-wise Radial Company Journey
+===================================== */
+
+.year-journey {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 25px;
+    padding: 15px 5px;
+}
+
+/* Circular layout */
+
+.year-circle {
+    width: 290px;
+    height: 290px;
+    position: relative;
+    border: 2px solid #8172df;
+    border-radius: 50%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(
+        circle,
+        #f8f7ff 0%,
+        #ffffff 70%
+    );
+}
+
+/* Inner decorative rings */
+
+.year-circle::before {
+    content: "";
+    position: absolute;
+    width: 215px;
+    height: 215px;
+    border: 2px dashed #a9a0e8;
+    border-radius: 50%;
+}
+
+.year-circle::after {
+    content: "";
+    position: absolute;
+    width: 165px;
+    height: 165px;
+    border: 1px solid #d7d2f5;
+    border-radius: 50%;
+}
+
+/* Centre company name */
+
+.year-center {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #172554;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.year-center span {
+    font-size: 20px;
+}
+
+.year-center h3 {
+    font-size: 13px;
+    margin: 3px 0;
+}
+
+.year-center p {
+    font-size: 10px;
+}
+
+/* Year nodes */
+
+.year-node {
+    position: absolute;
+    width: 65px;
+    height: 38px;
+    border: 1px solid #8172df;
+    border-radius: 20px;
+    background: white;
+    color: #5144a0;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    z-index: 3;
+    transition: 0.2s ease;
+}
+
+.year-node:hover,
+.year-node.active {
+    background: #172554;
+    color: white;
+    border-color: #172554;
+    box-shadow: 0 4px 12px rgba(23, 37, 84, 0.2);
+}
+
+/* Position ten year nodes */
+
+.year-node[data-index="0"] {
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.year-node[data-index="1"] {
+    top: 25px;
+    right: 10px;
+}
+
+.year-node[data-index="2"] {
+    top: 105px;
+    right: -25px;
+}
+
+.year-node[data-index="3"] {
+    bottom: 105px;
+    right: -25px;
+}
+
+.year-node[data-index="4"] {
+    bottom: 25px;
+    right: 10px;
+}
+
+.year-node[data-index="5"] {
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.year-node[data-index="6"] {
+    bottom: 25px;
+    left: 10px;
+}
+
+.year-node[data-index="7"] {
+    bottom: 105px;
+    left: -25px;
+}
+
+.year-node[data-index="8"] {
+    top: 105px;
+    left: -25px;
+}
+
+.year-node[data-index="9"] {
+    top: 25px;
+    left: 10px;
+}
+
+/* Year details panel */
+
+.year-details {
+    padding: 20px;
+    background: #f7f8fd;
+    border-radius: 12px;
+    min-height: 190px;
+}
+
+.year-details > span {
+    font-size: 10px;
+    font-weight: 700;
+    color: #8172df;
+    letter-spacing: 1px;
+}
+
+.year-details h3 {
+    margin: 12px 0;
+    color: #172554;
+    font-size: 21px;
+}
+
+.year-record {
+    padding: 12px 0;
+    border-bottom: 1px solid #e1e5ef;
+}
+
+.year-record strong {
+    font-size: 13px;
+    color: #303b50;
+}
+
+.year-record p,
+.year-details > div > p {
+    font-size: 12px;
+    color: #778397;
+    margin-top: 7px;
+}
+
+/* Responsive design */
+
+@media (max-width: 768px) {
+    .year-journey {
+        grid-template-columns: 1fr;
+    }
+
+    .year-circle {
+        width: 290px;
+        height: 290px;
+    }
+
+    .year-circle::before {
+        width: 215px;
+        height: 215px;
+    }
+
+    .year-circle::after {
+        width: 145px;
+        height: 145px;
+    }
+
+    .year-center {
+        width: 95px;
+        height: 95px;
+    }
+}
+
+
+/* =====================================
+   DATA QUALITY INSIGHTS - COMPACT VIEW
+===================================== */
+
+.quality-table {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Two-column heading */
+
+.quality-header,
+.quality-row {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 20px;
+}
+
+.quality-header {
+    padding: 13px 16px;
+    background: #f1efff;
+    color: #5144a0;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 8px;
+    letter-spacing: 0.5px;
+}
+
+/* Individual finding */
+
+.quality-row {
+    padding: 17px 16px;
+    border-bottom: 1px solid #e8ecf2;
+    align-items: center;
+}
+
+.quality-row:last-child {
+    border-bottom: none;
+}
+
+.quality-details h3 {
+    font-size: 14px;
+    color: #202b40;
+    margin-bottom: 9px;
+}
+
+.quality-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px 14px;
+    margin-bottom: 9px;
+}
+
+.quality-meta span {
+    font-size: 11px;
+    color: #64748b;
+}
+
+.quality-details > p {
+    font-size: 12px;
+    color: #778397;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.quality-severity {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* Severity colors */
+
+.quality-severity.critical {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.quality-severity.warning {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.quality-severity.low {
+    background: #dcfce7;
+    color: #166534;
+}
+
+/* Why it matters */
+
+.quality-impact {
+    padding: 12px 14px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 3px solid #a99de9;
+}
+
+.quality-impact p {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .quality-header {
+        display: none;
+    }
+
+    .quality-row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 18px 8px;
+    }
+
+    .quality-impact {
+        margin-top: 2px;
+        padding: 14px;
+    }
+}
+
+/* Equal Height - Company Journey & Data Quality */
+
+.timeline-section,
+.issues-section {
+    height: 500px;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.timeline-section #companyTimeline,
+.issues-section .investigation-board {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #a99de9 #f1efff;
+}

@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FileSure | Company Intelligence</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <h2>FileSure<span>.</span></h2>
+                <p>COMPANY INTELLIGENCE</p>
+            </div>
+
+            <nav class="sidebar-nav">
+                <p class="nav-heading">WORKSPACE</p>
+
+                <a href="#overview" class="nav-link active">
+                    <span>▦</span> Overview
+                </a>
+
+                <a href="#financial" class="nav-link">
+                    <span>◫</span> Financial Performance
+                </a>
+                <a href="#distribution" class="nav-link">
+                    <span>◉</span> Filing Distribution
+                </a>
+
+                <a href="#journey" class="nav-link">
+                    <span>◷</span> Company Journey
+                </a>
+
+                <a href="#insights" class="nav-link">
+                    <span>◇</span> Data Quality
+                </a>
+
+                <a href="#records" class="nav-link">
+                    <span>▤</span> Financial Records
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>FILE ANALYSIS</p>
+                <span>Fictional company dataset</span>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Dashboard -->
+        <main class="dashboard-main">
+
+            <!-- Top Bar -->
+            <header class="topbar">
+                <div>
+                    <p class="breadcrumb">FILESURE / COMPANY PROFILE</p>
+                    <h2>Company Intelligence</h2>
+                </div>
+                <div class="topbar-status">
+                    <span class="status-dot"></span>
+                    Filing Analysis
+                </div>
+            </header>
+
+
+            <div class="dashboard-content">
+
+                <!-- Company Overview -->
+               <section class="company-header" id="overview">
+                <div class="company-intro">
+                    <p class="section-label">COMPANY OVERVIEW / FINANCIAL STORY</p>
+                    <h1 id="companyName">
+                        Tarangini Packaging Private Limited
+                    </h1>
+                    <p class="company-description">
+                        Explore the company's financial evolution, key business
+                        milestones and growth patterns through its filing history.
+                    </p>
+                    <div class="company-highlights">
+                        <span>Financial Performance</span>
+                        <span>Business Milestones</span>
+                        <span>Data Insights</span>
+                    </div>
+                </div>
+                <div class="company-tag">
+                    <span class="company-tag-dot"></span>
+                    PRIVATE LIMITED
+                </div>
+            </section>
+
+
+                <!-- Summary Cards -->
+                <section class="summary-cards">
+
+                    <div class="card">
+                        <p>Total Filings</p>
+                        <h2 id="totalFilings">--</h2>
+                        <span>Records analysed</span>
+                    </div>
+
+                    <div class="card">
+                        <p>Latest Revenue</p>
+                        <h2 id="latestRevenue">--</h2>
+                        <span>Latest financial year</span>
+                    </div>
+
+                    <div class="card">
+                        <p>Latest Profit</p>
+                        <h2 id="latestProfit">--</h2>
+                        <span>Latest financial year</span>
+                    </div>
+
+                    <div class="card">
+                        <p>Data Issues</p>
+                        <h2 id="dataIssues">--</h2>
+                        <span>Items requiring review</span>
+                    </div>
+
+                </section>
+
+
+                <!-- Analytics Grid -->
+                <div class="dashboard-grid">
+
+                    <!-- Financial Performance -->
+                    <section class="financial-section" id="financial">
+
+                        <div class="section-heading">
+                            <div>
+                                <h2>Financial Performance</h2>
+                                <p>Year-wise revenue and profit overview</p>
+                            </div>
+
+                            <span class="unit-label">₹ Lakhs</span>
+                        </div>
+
+                        <div id="financialChart">
+                            Financial chart will appear here.
+                        </div>
+
+                    </section>
+                    <!-- Filing Distribution --> 
+                    <section class="distribution-section" id="distribution">                        <div class="section-heading">
+                             <div>
+                                <h2>Filing Distribution</h2>
+                                <p>Breakdown of company filing categories</p>
+                            </div>
+                        </div>
+                        <div class="distribution-chart">
+                            <canvas id="filingDistributionChart"></canvas>
+                        </div>
+                    </section>
+                    <!-- Company Journey Dashboard -->
+                     <section class="timeline-section journey-section" id="journey">
+                        <div class="section-heading">
+                            <div>
+                                <h2>Company Journey</h2>
+                                <p>Key stages and milestones in the company's history</p>
+                            </div>
+                            <span class="unit-label">2016 – 2025</span>
+                        </div>
+                        <div id="companyTimeline">
+                            Company journey will appear here.
+                        </div>
+                    </section>
+                    
+                    <!-- Data Quality Insights -->
+                     <section class="issues-section" id="insights">
+                        <div class="section-heading">
+                             <div>
+                                <h2>Data Quality Insights</h2>
+                                <p>Automated investigation of data inconsistencies and anomalies</p>
+                            </div>
+                            <span class="unit-label" id="issueCount">
+                                5 Findings
+                            </span>
+                        </div>
+                        <div id="issuesList" class="investigation-board">
+                            Data quality information will appear here.
+                        </div>
+                    </section>
+
+
+                    <!-- Financial Records -->
+                    <section class="records-section" id="records">
+
+                        <div class="section-heading">
+                            <div>
+                                <h2>Financial Records</h2>
+                                <p>Consolidated year-wise financial data</p>
+                            </div>
+                        </div>
+
+                        <div class="table-container">
+
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Financial Year</th>
+                                        <th>Revenue (₹ Lakhs)</th>
+                                        <th>Profit (₹ Lakhs)</th>
+                                        <th>Filing ID</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="financialTable">
+                                </tbody>
+
+                            </table>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- Footer -->
+                <footer class="dashboard-footer">
+                    FileSure Company Intelligence Dashboard
+                    <span>Financial data is fictional and provided for demonstration.</span>
+                </footer>
+
+            </div>
+
+        </main>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="./js/app.js"></script>
+
+
+</body>
+</html>
