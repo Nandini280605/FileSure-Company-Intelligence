@@ -4,4 +4,4 @@
 
 - **Purpose:** FileSure Company Intelligence Dashboard development
 - **Platform:** ChatGPT
-- **Conversation Link:** https://chatgpt.com/c/6b33c73e-5744-83ec-bd4f-4834fc8aa782
+- **Conversation Link:** https://chatgpt.com/share/6b35d6cc-8a9c-83e8-b171-13d00ca9f2ee
